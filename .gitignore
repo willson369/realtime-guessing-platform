@@ -1,0 +1,8 @@
+/bin/
+/tmp/
+/coverage.out
+/coverage.html
+*.test
+.idea/
+.vscode/
+.env
