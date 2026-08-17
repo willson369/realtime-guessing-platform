@@ -1,0 +1,7 @@
+.git
+bin
+coverage.out
+coverage.html
+*.test
+.idea
+.vscode
